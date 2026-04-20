@@ -24,10 +24,10 @@ When making changes, prefer a practical operations-first mindset:
 
 ## Repository Layout
 
-- `zeek_mcp_server/__main__.py`: CLI entrypoint and transport flags
-- `zeek_mcp_server/server.py`: FastMCP server construction
-- `zeek_mcp_server/diagnostics.py`: log readers and aggregation logic
-- `zeek_mcp_server/config.py`: environment and path configuration
+- `src/zeek_mcp_server/__main__.py`: CLI entrypoint and transport flags
+- `src/zeek_mcp_server/server.py`: FastMCP server construction
+- `src/zeek_mcp_server/diagnostics.py`: log readers and aggregation logic
+- `src/zeek_mcp_server/config.py`: environment and path configuration
 - `tests/test_diagnostics.py`: diagnostics-layer unit tests
 - `tests/test_mcp_server.py`: `stdio` and HTTP transport smoke tests
 - `tests/fixtures/`: sample Zeek logs and summary data
@@ -65,7 +65,7 @@ Run these commands before finishing a non-trivial change:
 ```bash
 source .venv/bin/activate
 python -m unittest discover -s tests -v
-python -m compileall zeek_mcp_server tests
+python -m compileall src/zeek_mcp_server tests
 bash -n scripts/deploy_remote.sh
 bash -n scripts/install_systemd_service.sh
 python -m zeek_mcp_server --help
@@ -85,7 +85,7 @@ If CI is added later, keep it aligned with the same local checks used here:
 ```bash
 source .venv/bin/activate
 python -m unittest discover -s tests -v
-python -m compileall zeek_mcp_server tests
+python -m compileall src/zeek_mcp_server tests
 bash -n scripts/deploy_remote.sh
 bash -n scripts/install_systemd_service.sh
 python -m zeek_mcp_server --help

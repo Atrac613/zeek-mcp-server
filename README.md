@@ -196,11 +196,11 @@ The primary public surface is the MCP server itself.
 
 ## Repository Layout
 
-- `zeek_mcp_server/__main__.py`: CLI entrypoint and transport argument parsing
-- `zeek_mcp_server/server.py`: MCP server construction and tool/resource/prompt
+- `src/zeek_mcp_server/__main__.py`: CLI entrypoint and transport argument parsing
+- `src/zeek_mcp_server/server.py`: MCP server construction and tool/resource/prompt
   registration
-- `zeek_mcp_server/diagnostics.py`: streaming log readers and aggregation logic
-- `zeek_mcp_server/config.py`: environment-driven server configuration
+- `src/zeek_mcp_server/diagnostics.py`: streaming log readers and aggregation logic
+- `src/zeek_mcp_server/config.py`: environment-driven server configuration
 - `tests/test_diagnostics.py`: unit tests for aggregation logic
 - `tests/test_mcp_server.py`: `stdio` and HTTP transport smoke tests
 - `tests/fixtures/`: sample Zeek JSON Lines and summary fixtures
@@ -224,7 +224,7 @@ Check import-time compilation:
 
 ```bash
 source .venv/bin/activate
-python -m compileall zeek_mcp_server tests
+python -m compileall src/zeek_mcp_server tests
 ```
 
 Check the deploy script syntax:

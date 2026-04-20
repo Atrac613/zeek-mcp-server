@@ -5,6 +5,11 @@ import sys
 import unittest
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent.parent
+SRC_ROOT = ROOT / "src"
+if str(SRC_ROOT) not in sys.path:
+    sys.path.insert(0, str(SRC_ROOT))
+
 import httpx
 
 try:
@@ -21,7 +26,6 @@ from zeek_mcp_server.config import ZeekServerConfig
 from zeek_mcp_server.server import create_server
 
 
-ROOT = Path(__file__).resolve().parent.parent
 FIXTURE_ROOT = Path(__file__).parent / "fixtures"
 
 
@@ -44,6 +48,12 @@ class MCPServerSmokeTestCase(unittest.IsolatedAsyncioTestCase):
                 "ZEEK_MCP_STATS_LOG_PATH": str(spool / "stats.log"),
                 "ZEEK_MCP_NOW_TS": "1700000000",
             }
+        )
+        existing_pythonpath = os.environ.get("PYTHONPATH")
+        os.environ["PYTHONPATH"] = (
+            f"{SRC_ROOT}{os.pathsep}{existing_pythonpath}"
+            if existing_pythonpath
+            else str(SRC_ROOT)
         )
 
     def tearDown(self) -> None:

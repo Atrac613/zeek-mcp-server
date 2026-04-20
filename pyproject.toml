@@ -22,5 +22,9 @@ zeek-mcp-server = "zeek_mcp_server.__main__:main"
 [tool.setuptools]
 include-package-data = true
 
+[tool.setuptools.package-dir]
+"" = "src"
+
 [tool.setuptools.packages.find]
+where = ["src"]
 include = ["zeek_mcp_server*"]
