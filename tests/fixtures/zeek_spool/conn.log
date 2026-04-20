@@ -1,0 +1,6 @@
+{"ts": 1699999410.0, "uid": "C1", "id.orig_h": "10.0.0.3", "id.resp_h": "8.8.4.4", "id.resp_p": 53, "service": "dns", "conn_state": "SF"}
+{"ts": 1699999420.0, "uid": "C2", "id.orig_h": "10.0.0.4", "id.resp_h": "93.184.216.34", "id.resp_p": 80, "service": "http", "conn_state": "SF"}
+not-json
+{"ts": 1699999710.0, "uid": "C3", "id.orig_h": "10.0.0.1", "id.resp_h": "8.8.8.8", "id.resp_p": 53, "service": "dns", "conn_state": "SF"}
+{"ts": 1699999720.0, "uid": "C4", "id.orig_h": "10.0.0.2", "id.resp_h": "1.1.1.1", "id.resp_p": 443, "service": "ssl", "conn_state": "S0"}
+{"ts": 1699999730.0, "uid": "C5", "id.orig_h": "10.0.0.1", "id.resp_h": "1.1.1.1", "id.resp_p": 443, "service": "ssl", "conn_state": "SF"}

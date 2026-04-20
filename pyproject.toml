@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zeek-mcp-server"
+version = "0.1.0"
+description = "Python MCP server for operational diagnostics over Zeek JSON logs and summary JSON files."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Osamu Noguchi" }
+]
+dependencies = [
+  "mcp>=1.0.0,<2.0.0"
+]
+
+[project.scripts]
+zeek-mcp-server = "zeek_mcp_server.__main__:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["zeek_mcp_server*"]

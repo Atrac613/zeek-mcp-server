@@ -1,0 +1,2 @@
+{"ts": 1699999722.0, "uid": "N1", "note": "Scan::Port_Scan", "src": "10.0.0.2", "dst": "10.0.0.10"}
+{"ts": 1699999440.0, "uid": "N2", "note": "SSL::Invalid_Server_Cert", "src": "10.0.0.4", "dst": "10.0.0.11"}

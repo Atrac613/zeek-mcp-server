@@ -1,0 +1,5 @@
+{"ts": 1699999415.0, "uid": "D1", "id.orig_h": "10.0.0.3", "query": "example.org", "qtype_name": "A", "rcode_name": "NOERROR", "answers": ["93.184.216.35"]}
+{"ts": 1699999425.0, "uid": "D2", "id.orig_h": "10.0.0.4", "query": "old.example", "qtype_name": "A", "rcode_name": "NXDOMAIN", "answers": []}
+{"ts": 1699999715.0, "uid": "D3", "id.orig_h": "10.0.0.1", "query": "example.com", "qtype_name": "A", "rcode_name": "NOERROR", "answers": ["93.184.216.34"]}
+{"ts": 1699999725.0, "uid": "D4", "id.orig_h": "10.0.0.2", "query": "printer.local", "qtype_name": "PTR", "rcode_name": "NXDOMAIN", "answers": []}
+{"ts": 1699999735.0, "uid": "D5", "id.orig_h": "10.0.0.1", "query": "bad.example", "qtype_name": "A", "rcode_name": "SERVFAIL", "answers": []}
